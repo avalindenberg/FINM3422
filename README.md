@@ -40,3 +40,8 @@ Oscar successfully cloned the repo
 
 Student: Dylan successfully cloned the repo.
 Oscar successfully cloned the repo
+
+new change
+
+$ git config --global user.name "Ava Lindenberg"
+$ git config --global user.email "a.lindenberg@student.uq.edu.au"
